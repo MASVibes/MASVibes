@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/topo-banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/topo-banner-light.svg" />
-    <img alt="MAS — Zero-install tools built for real-world workflows." src="./assets/topo-banner-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/topo-3d-banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/topo-3d-banner-light.png" />
+    <img alt="MAS — Zero-install tools built for real-world workflows." src="./assets/topo-3d-banner-dark.png" width="100%" />
   </picture>
 </p>
 
