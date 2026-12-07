@@ -1,0 +1,44 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/topo-banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/topo-banner-light.svg" />
+    <img alt="MAS — Zero-install tools built for real-world workflows." src="./assets/topo-banner-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <strong>Zero-install tools built for real-world workflows.</strong>
+</p>
+
+<br />
+
+## Featured Products
+
+| Product | Overview | Access |
+| :--- | :--- | :--- |
+| **[MAS HTML Picture Viewer](https://github.com/MASVibes/mas-html-picture-viewer)** | Lightweight, cross-platform browser image & Camera RAW inspector with live RGB histogram, EXIF metadata, interactive ESRI satellite GPS map, magnifier loupe, and snapshot/crop studio. Runs offline on macOS & Windows. | [Launch Live ↗](https://masvibes.github.io/mas-html-picture-viewer/) · [Repository](https://github.com/MASVibes/mas-html-picture-viewer) · [Download ZIP](https://github.com/MASVibes/mas-html-picture-viewer/raw/main/MAS_HTML_Picture_Viewer_Shareable.zip) |
+| **[E09 Ahmed — Interactive Spatial Model](https://github.com/MASVibes/apartment-3d-floorplan)** | Self-contained interactive WebGL spatial model built for desktop and mobile browsers with zero external dependencies. | [Launch Live ↗](https://masvibes.github.io/apartment-3d-floorplan/) · [Repository](https://github.com/MASVibes/apartment-3d-floorplan) |
+
+> *Active workspace — additional MAS tools, viewers, and utilities are added as they are field-tested.*
+
+<br />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/topo-divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/topo-divider-light.svg" />
+    <img alt="" src="./assets/topo-divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+## Design Principles
+
+- **Zero-Install First** — Open directly in any modern browser or launch straight from a single folder. No installers, no runtime bloat.
+- **Built for the Field** — Offline-capable, fast on large assets, and designed around practical day-to-day workflows.
+- **Self-Contained & Portable** — Clean standalone files and shareable bundles that work seamlessly across macOS and Windows.
+
+<br />
+
+<p align="center">
+  <sub>© 2026 <strong>MAS</strong>. All Rights Reserved. All products, source files, documentation, and graphics in this space are proprietary works of MAS unless explicitly stated otherwise.</sub>
+</p>
