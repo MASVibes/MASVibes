@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="MAS — Zero-install tools built for real-world workflows." src="./assets/topo-3d-molten-banner.png" width="100%" />
+  <img alt="MAS — Zero-install tools built for real-world workflows." src="./assets/topo-hero-banner.png" width="100%" />
 </p>
 
 <p align="center">
@@ -23,11 +23,7 @@
 <br />
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/topo-divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/topo-divider-light.svg" />
-    <img alt="" src="./assets/topo-divider-dark.svg" width="100%" />
-  </picture>
+  <img alt="" src="./assets/topo-divider-molten.png" width="100%" />
 </p>
 
 ## Design Principles
