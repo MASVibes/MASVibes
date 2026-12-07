@@ -16,6 +16,7 @@
 
 | Product | Overview | Access |
 | :--- | :--- | :--- |
+| **[MAS Historic Map Tracer](https://github.com/MASVibes/mas-historic-map-tracer)** | Zero-backend archival map georeferencer, Thin-Plate Spline (TPS) rubber-sheeter, Live Satellite QC (ESRI World Imagery), optional BYOK AI landmark assistant, and GPX/GeoJSON digitizer — pre-loaded with 1930–32 Arabian expedition demos. | [Launch Live ↗](https://masvibes.github.io/mas-historic-map-tracer/) · [Repository](https://github.com/MASVibes/mas-historic-map-tracer) |
 | **[MAS HTML Picture Viewer](https://github.com/MASVibes/mas-html-picture-viewer)** | Lightweight, cross-platform browser image & Camera RAW inspector with live RGB histogram, EXIF metadata, interactive ESRI satellite GPS map, magnifier loupe, and snapshot/crop studio. Runs offline on macOS & Windows. | [Launch Live ↗](https://masvibes.github.io/mas-html-picture-viewer/) · [Repository](https://github.com/MASVibes/mas-html-picture-viewer) · [Download ZIP](https://github.com/MASVibes/mas-html-picture-viewer/raw/main/MAS_HTML_Picture_Viewer_Shareable.zip) |
 | **[E09 Ahmed — Interactive Spatial Model](https://github.com/MASVibes/apartment-3d-floorplan)** | Self-contained interactive WebGL spatial model built for desktop and mobile browsers with zero external dependencies. | [Launch Live ↗](https://masvibes.github.io/apartment-3d-floorplan/) · [Repository](https://github.com/MASVibes/apartment-3d-floorplan) |
 
